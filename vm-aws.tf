@@ -3,7 +3,7 @@ resource "aws_key_pair" "key44" {
   public_key = var.aws_key_pub
 }
 
-resource "aws_instance" "vm55" {
+resource "aws_instance" "vm67" {
   ami                         = "ami-020cba7c55df1f615"
   instance_type               = "t3.micro"
   key_name                    = aws_key_pair.key.key_name
