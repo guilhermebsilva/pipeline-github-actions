@@ -1,6 +1,6 @@
 locals {
   common_tags = {
-    owner      = "brancalliao"
+    owner      = "brancalliao35"
     managed-by = "terraform"
   }
 }
