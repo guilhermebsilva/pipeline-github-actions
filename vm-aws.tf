@@ -1,9 +1,9 @@
-resource "aws_key_pair" "key" {
+resource "aws_key_pair" "key44" {
   key_name   = "aws-key-pipelines"
   public_key = var.aws_key_pub
 }
 
-resource "aws_instance" "vm" {
+resource "aws_instance" "vm55" {
   ami                         = "ami-020cba7c55df1f615"
   instance_type               = "t3.micro"
   key_name                    = aws_key_pair.key.key_name

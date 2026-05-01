@@ -1,5 +1,5 @@
 resource "azurerm_resource_group" "rg" {
-  name     = "rg-vm"
+  name     = "rg-vm23"
   location = "West Europe"
 
   tags = local.common_tags
@@ -18,7 +18,7 @@ resource "azurerm_public_ip" "ip" {
 }
 
 resource "azurerm_network_interface" "nic" {
-  name                = "nic-terraform"
+  name                = "nic-terraform35"
   location            = azurerm_resource_group.rg.location
   resource_group_name = azurerm_resource_group.rg.name
 
