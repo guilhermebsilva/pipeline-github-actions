@@ -1,5 +1,5 @@
 variable "aws_key_pub" {
-  description = "Chave publica da aws"
+  description = "Chave publica da aws33"
   type        = string
 }
 
